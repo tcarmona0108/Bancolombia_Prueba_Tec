@@ -1,0 +1,11 @@
+{
+  "AUC_val": 0.6792,
+  "Gini_val": 0.3584,
+  "KS_val": 0.2894,
+  "Brier_val": 0.0657,
+  "default_2018": 0.0908,
+  "default_2019": 0.0725,
+  "PSI_PD_18_19": 0.0039,
+  "pct_val": 0.9454,
+  "pct_val_oficial": 0.8003
+}

@@ -1,0 +1,242 @@
+{
+  "n_train": 28276,
+  "n_train_obj": 6102,
+  "n_val_obj": 2068,
+  "n_test": 5889,
+  "base_rate_obj": 0.0908,
+  "base_rate_adic": 0.0609,
+  "iv": {
+    "CO01END086RO": 0.5824,
+    "CO01END010RO": 0.5331,
+    "CO02MOR092TO": 0.3123,
+    "CO02NUM043RO": 0.1986,
+    "CO01MOR098RO": 0.1745,
+    "CO02EXP011TO": 0.1626,
+    "CO01END051RO": 0.1481,
+    "CO01END094RO": 0.1467,
+    "CO01END002RO": 0.1458,
+    "CO01ACP011RO": 0.1417,
+    "CO01EXP003RO": 0.1243,
+    "disp309": 0.1049,
+    "CO02EXP004TO": 0.0715,
+    "trx106": 0.0601,
+    "CO01EXP002AH": 0.0578,
+    "trx102": 0.0534,
+    "trx143": 0.0525,
+    "CO01EXP001CC": 0.0408,
+    "CO02END015CC": 0.036,
+    "CO01ACP017CC": 0.0238,
+    "trx39": 0.0209,
+    "CO02NUM086AH": 0.0192,
+    "CO01NUM002AH": 0.0121,
+    "trx158": 0.0098
+  },
+  "sel": [
+    "trx39",
+    "trx102",
+    "trx106",
+    "trx143",
+    "disp309",
+    "CO01END010RO",
+    "CO01ACP017CC",
+    "CO02EXP011TO",
+    "CO02EXP004TO",
+    "CO01EXP001CC",
+    "CO01EXP003RO",
+    "CO02END015CC",
+    "CO01END002RO",
+    "CO01END086RO",
+    "CO01END094RO",
+    "CO02NUM043RO",
+    "CO01EXP002AH",
+    "CO01END051RO",
+    "CO01ACP011RO",
+    "CO02MOR092TO",
+    "CO01MOR098RO"
+  ],
+  "method": "binning_centrado_geometrico",
+  "bounds": [
+    0.0079,
+    0.0168,
+    0.029,
+    0.0484,
+    0.0848,
+    0.1609,
+    0.3074
+  ],
+  "auc_val": 0.6792,
+  "gini_val": 0.3584,
+  "pct_train": 0.8509,
+  "pct_val": 0.9454,
+  "pct_val_oficial": 0.8003,
+  "bandas_pobladas_val": 8,
+  "bandas_en_rango_val": 6,
+  "boot_mean": 0.5925,
+  "boot_lo": 0.2345,
+  "boot_hi": 0.9449,
+  "val_table": [
+    {
+      "grupo": "t1",
+      "n": 10,
+      "tasa_obs": 0.0,
+      "en_rango": true,
+      "lo": 0.0,
+      "hi": 0.01
+    },
+    {
+      "grupo": "t2",
+      "n": 99,
+      "tasa_obs": 0.0202,
+      "en_rango": false,
+      "lo": 0.01,
+      "hi": 0.015
+    },
+    {
+      "grupo": "t3",
+      "n": 219,
+      "tasa_obs": 0.0274,
+      "en_rango": true,
+      "lo": 0.015,
+      "hi": 0.03
+    },
+    {
+      "grupo": "t4",
+      "n": 325,
+      "tasa_obs": 0.04,
+      "en_rango": true,
+      "lo": 0.03,
+      "hi": 0.045
+    },
+    {
+      "grupo": "t5",
+      "n": 481,
+      "tasa_obs": 0.0541,
+      "en_rango": true,
+      "lo": 0.045,
+      "hi": 0.08
+    },
+    {
+      "grupo": "t6",
+      "n": 641,
+      "tasa_obs": 0.0811,
+      "en_rango": true,
+      "lo": 0.08,
+      "hi": 0.15
+    },
+    {
+      "grupo": "t7",
+      "n": 279,
+      "tasa_obs": 0.1685,
+      "en_rango": true,
+      "lo": 0.15,
+      "hi": 0.3
+    },
+    {
+      "grupo": "t8",
+      "n": 14,
+      "tasa_obs": 0.2857,
+      "en_rango": false,
+      "lo": 0.3,
+      "hi": 1.0
+    }
+  ],
+  "train_table": [
+    {
+      "grupo": "t1",
+      "n": 42,
+      "tasa_obs": 0.0,
+      "en_rango": true,
+      "lo": 0.0,
+      "hi": 0.01
+    },
+    {
+      "grupo": "t2",
+      "n": 349,
+      "tasa_obs": 0.0258,
+      "en_rango": false,
+      "lo": 0.01,
+      "hi": 0.015
+    },
+    {
+      "grupo": "t3",
+      "n": 561,
+      "tasa_obs": 0.0125,
+      "en_rango": false,
+      "lo": 0.015,
+      "hi": 0.03
+    },
+    {
+      "grupo": "t4",
+      "n": 878,
+      "tasa_obs": 0.0433,
+      "en_rango": true,
+      "lo": 0.03,
+      "hi": 0.045
+    },
+    {
+      "grupo": "t5",
+      "n": 1465,
+      "tasa_obs": 0.0662,
+      "en_rango": true,
+      "lo": 0.045,
+      "hi": 0.08
+    },
+    {
+      "grupo": "t6",
+      "n": 1984,
+      "tasa_obs": 0.1099,
+      "en_rango": true,
+      "lo": 0.08,
+      "hi": 0.15
+    },
+    {
+      "grupo": "t7",
+      "n": 791,
+      "tasa_obs": 0.2174,
+      "en_rango": true,
+      "lo": 0.15,
+      "hi": 0.3
+    },
+    {
+      "grupo": "t8",
+      "n": 32,
+      "tasa_obs": 0.4062,
+      "en_rango": true,
+      "lo": 0.3,
+      "hi": 1.0
+    }
+  ],
+  "test_dist": {
+    "t1": 92,
+    "t2": 453,
+    "t3": 721,
+    "t4": 1005,
+    "t5": 1414,
+    "t6": 1612,
+    "t7": 558,
+    "t8": 34
+  },
+  "coef": {
+    "trx39": -1.6283,
+    "CO02END015CC": -0.9369,
+    "CO01END094RO": 0.8543,
+    "disp309": -0.8205,
+    "CO02EXP004TO": -0.7555,
+    "CO02MOR092TO": -0.664,
+    "trx106": -0.6031,
+    "CO01END010RO": -0.6002,
+    "CO02EXP011TO": -0.5481,
+    "CO01END086RO": -0.5277,
+    "CO01EXP001CC": 0.5249,
+    "trx143": -0.5215,
+    "trx102": -0.4866,
+    "CO02NUM043RO": -0.4758,
+    "CO01EXP003RO": 0.4305,
+    "CO01EXP002AH": -0.2385,
+    "CO01MOR098RO": -0.1897,
+    "CO01ACP017CC": -0.1557,
+    "CO01ACP011RO": 0.0957,
+    "CO01END002RO": -0.0362,
+    "CO01END051RO": -0.0187
+  }
+}
